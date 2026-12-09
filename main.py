@@ -1,6 +1,6 @@
 from pathlib import Path
 
-LINE = "Pickle, one-eared grey tom, screams outside the bathroom at 4:10 a.m. until I run the tap, sniffs the water once, walks off, and leaves me barefoot in the dark with the sink running."
+LINE = "Pickle, one-eared grey tom, screams at the bathroom door at 4:10 a.m. until I run the tap, sniffs it once, and leaves; I'm left barefoot in the dark, sink running, his full water bowl untouched."
 
 out = Path("/output")
 out.mkdir(parents=True, exist_ok=True)
